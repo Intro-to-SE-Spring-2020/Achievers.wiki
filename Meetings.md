@@ -14,6 +14,6 @@ Meeting #2 - Date: 01/28/2020 - Time: 6:30 to 8:00
    - Eddie absent due to sickness (Notified over discord and communicated during this time)
    - Updated ReadMe to include a short description of our project website's goals
 
-Meeting #2 - Fate: 02/04/2020 - Time: 6:30 to 
-   - Established each members goals to achieve for the next meeting
+Meeting #3 - Fate: 02/04/2020 - Time: 6:30 to 
+   - Established each member's goals to achieve for the next meeting
    - Discussed the requirements for the log-in story and create account story
