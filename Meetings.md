@@ -14,6 +14,16 @@ Meeting #2 - Date: 01/28/2020 - Time: 6:30 to 8:00
    - Eddie absent due to sickness (Notified over discord and communicated during this time)
    - Updated ReadMe to include a short description of our project website's goals
 
-Meeting #3 - Fate: 02/04/2020 - Time: 6:30 to 
+Meeting #3 - Date: 02/04/2020 - Time: 6:30 to 7:40
    - Established each member's goals to achieve for the next meeting
    - Discussed the requirements for the log-in story and create account story
+
+Meeting #4 - Date: 02/11/2020 - Time: 6:30 to 
+   - Felicity missing due to sickness
+   - Ran through an instructional meeting of GitHub
+   - Divided up sequence diagrams
+      - Caleb Mills: 1. Comment User Story, 2. Search User Story
+      - Dalton Pruitt: 1. Create User user story, 2. Login user story
+      - Darius Wheeler: 1. Follow a User user story, 2. Like Tweet user story
+      - Felicity Harvard: 1. Post Tweet user story, 2. Edit Profile user story
+  - Eddie started working on the HTML and CSS for the login and create user page
