@@ -27,3 +27,4 @@ Meeting #4 - Date: 02/11/2020 - Time: 6:30 to
       - Darius Wheeler: 1. Follow a User user story, 2. Like Tweet user story
       - Felicity Harvard: 1. Post Tweet user story, 2. Edit Profile user story
   - Eddie started working on the HTML and CSS for the login and create user page
+      - Creating layout for the homepage
