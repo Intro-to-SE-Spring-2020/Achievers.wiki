@@ -28,3 +28,11 @@ Meeting #4 - Date: 02/11/2020 - Time: 6:30 to 8:00
       - Felicity Harvard: 1. Post Tweet user story, 2. Edit Profile user story
   - Eddie started working on the HTML and CSS for the login and create user page
       - Creating layout for the homepage
+
+Meeting #5 - Date: 02/18/2020 - Time: 6:30 to 8:00
+- Potential Agenda Items:   (DP)
+    1. Sequence Diagram Progress
+    2. Architecture Decisions
+    3. Discuss Work on Core Features
+    4. Work later this week..?
+- Meeting Minutes:
