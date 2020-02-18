@@ -18,7 +18,7 @@ Meeting #3 - Date: 02/04/2020 - Time: 6:30 to 7:40
    - Established each member's goals to achieve for the next meeting
    - Discussed the requirements for the log-in story and create account story
 
-Meeting #4 - Date: 02/11/2020 - Time: 6:30 to 
+Meeting #4 - Date: 02/11/2020 - Time: 6:30 to 8:00
    - Felicity missing due to sickness
    - Ran through an instructional meeting of GitHub
    - Divided up sequence diagrams
