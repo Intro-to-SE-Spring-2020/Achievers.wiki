@@ -19,7 +19,7 @@ Meeting #3 - Date: 02/04/2020 - Time: 6:30 to 7:40
    - Discussed the requirements for the log-in story and create account story
 
 Meeting #4 - Date: 02/11/2020 - Time: 6:30 to 8:00
-   - Felicity missing due to sickness
+   - Felicity missing due to sickness (Notified over discord of tasks)
    - Ran through an instructional meeting of GitHub
    - Divided up sequence diagrams
       - Caleb Mills: 1. Comment User Story, 2. Search User Story
