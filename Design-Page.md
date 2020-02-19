@@ -10,4 +10,4 @@ Here is all of the design documentation for our project!
   - [Create Tweet](https://raw.githubusercontent.com/Intro-to-SE-Spring-2020/Achievers/883eccc84ae6b7a4c31331755452494f1428cbf2/Post.png)
 - Class Diagrams
   - [Tweet](https://github.com/Intro-to-SE-Spring-2020/Achievers/blob/Darius-Wheeler/tweetdiagram.PNG)
-  - [User]
+  - [User](https://raw.githubusercontent.com/Intro-to-SE-Spring-2020/Achievers/01785ceb16573e77a6588546c7fd5951f4ba082c/user%20Class%20digram.png)
