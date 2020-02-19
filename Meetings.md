@@ -43,3 +43,4 @@ Meeting #5 - Date: 02/18/2020 - Time: 6:30 to 8:00
 - Divided up sequence diagrams
     - Felicity Harvard: Comment User Story
     - Darius Wheeler: Search User Story
+- Eddie missing due to sickness (Notified over discord of tasks)
