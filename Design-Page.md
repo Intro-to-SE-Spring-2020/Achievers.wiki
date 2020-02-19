@@ -6,3 +6,6 @@ Here is all of the design documentation for our project!
   - [Follow User](https://github.com/Intro-to-SE-Spring-2020/Achievers/blob/Darius-Wheeler/followuser.PNG)
   - [Like Tweet](https://github.com/Intro-to-SE-Spring-2020/Achievers/blob/Darius-Wheeler/liketweet.PNG)
   - [Tweet Class Diagram](https://github.com/Intro-to-SE-Spring-2020/Achievers/blob/Darius-Wheeler/tweetdiagram.PNG)
+
+- Class Diagrams
+ - [Tweet Class Diagram](https://github.com/Intro-to-SE-Spring-2020/Achievers/blob/Darius-Wheeler/tweetdiagram.PNG)
