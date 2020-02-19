@@ -1,4 +1,4 @@
 Here is all of the design documentation for our project!
 
 - Sequence Diagrams
-  - ![](https://github.com/Intro-to-SE-Spring-2020/Achievers/blob/daltons_branch/Account_Creation-Sequence_Diagram-MVC_Arch.pdf)
+  - [Account Creation](https://github.com/Intro-to-SE-Spring-2020/Achievers/blob/daltons_branch/Account_Creation-Sequence_Diagram-MVC_Arch.pdf)
