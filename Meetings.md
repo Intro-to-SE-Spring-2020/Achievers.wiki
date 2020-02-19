@@ -36,6 +36,13 @@ Meeting #5 - Date: 02/18/2020 - Time: 6:30 to 8:00
     3. Discuss Work on Core Features
     4. Work later this week..?
     5. Implement CI?
+- Caleb is focusing on the implementation of login and posting a tweet.
+- Class diagram divided up 
+    - Felicity Harvard: User Class Diagram
+    - Darius Wheeler: Post Class Diagram
+- Divided up sequence diagrams
+    - Felicity Harvard: Comment User Story
+    - Darius Wheeler: Search User Story
 - Meeting Minutes:
     - Do not have to do OO design
     - 
