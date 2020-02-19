@@ -35,4 +35,6 @@ Meeting #5 - Date: 02/18/2020 - Time: 6:30 to 8:00
     2. Architecture Decisions
     3. Discuss Work on Core Features
     4. Work later this week..?
+    5. Implement CI?
 - Meeting Minutes:
+    - 
