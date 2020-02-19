@@ -7,7 +7,7 @@ Here is all of the design documentation for our project!
   - [Like Tweet](https://github.com/Intro-to-SE-Spring-2020/Achievers/blob/Darius-Wheeler/liketweet.PNG)
   - [Comment](Edit Profile.png)
   - [Edit Profile](https://github.com/Intro-to-SE-Spring-2020/Achievers/blob/883eccc84ae6b7a4c31331755452494f1428cbf2/Edit%20Profile.png)
-  - [Create Tweet]
+  - [Create Tweet](https://raw.githubusercontent.com/Intro-to-SE-Spring-2020/Achievers/883eccc84ae6b7a4c31331755452494f1428cbf2/Post.png)
 - Class Diagrams
   - [Tweet](https://github.com/Intro-to-SE-Spring-2020/Achievers/blob/Darius-Wheeler/tweetdiagram.PNG)
   - [User]
