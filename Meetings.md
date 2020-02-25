@@ -44,3 +44,9 @@ Meeting #5 - Date: 02/18/2020 - Time: 6:30 to 8:00
     - Felicity Harvard: Comment User Story
     - Darius Wheeler: Search User Story
 - Eddie missing due to sickness (Notified over discord of tasks)
+
+Meeting #6 - Date: 02/25/2020 - Time: 6:30 to 8:00
+- Sprint 2 Due Today
+    - Account Creation, Login, (and Post Tweet) finished
+- Travis CI Integration ( [some] (https://docs.travis-ci.com/user/tutorial/) [links] (https://www.baeldung.com/travis-ci-build-pipeline) [for Travis CI] (https://github.com/mbonaci/mbo-storm/wiki/Integrate-Travis-CI-with-your-GitHub-repo) )
+- Other Stuff
