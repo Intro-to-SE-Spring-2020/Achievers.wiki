@@ -47,6 +47,10 @@ Meeting #5 - Date: 02/18/2020 - Time: 6:30 to 8:00
 
 Meeting #6 - Date: 02/25/2020 - Time: 6:30 to 8:00
 - Sprint 2 Due Today
-    - Account Creation, Login, (and Post Tweet) finished
+    - Account Creation, Login, and Post Tweet finished
+    - Need to combine the Home webpage and the Home page logic
+    - Caleb and Eddie demoed what we currently have; Mr. Do asked questions; Caleb and Eddie answered
 - Travis CI Integration ( [some](https://docs.travis-ci.com/user/tutorial/) [links](https://www.baeldung.com/travis-ci-build-pipeline) [for Travis CI](https://github.com/mbonaci/mbo-storm/wiki/Integrate-Travis-CI-with-your-GitHub-repo) )
-- Other Stuff
+    - Mr. Do helped us understand some of the basics of how Travis CI operates
+    - For testing PHP, [need to use](https://docs.travis-ci.com/user/languages/php/) [atuom](http://atoum.org/)
+    - For JS, [can use](https://boneskull.com/mocha-and-travis-ci-build-stages/) [mocha](https://github.com/mochajs/mocha) ([getting started with mocha](https://medium.com/caffeine-and-testing/getting-started-with-mocha-bfa20d403186))
