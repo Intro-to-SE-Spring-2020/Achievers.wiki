@@ -54,3 +54,13 @@ Meeting #6 - Date: 02/25/2020 - Time: 6:30 to 8:00
     - Mr. Do helped us understand some of the basics of how Travis CI operates
     - For testing PHP, [need to use](https://docs.travis-ci.com/user/languages/php/) [atuom](http://atoum.org/)
     - For JS, [can use](https://boneskull.com/mocha-and-travis-ci-build-stages/) [mocha](https://github.com/mochajs/mocha) ([getting started with mocha](https://medium.com/caffeine-and-testing/getting-started-with-mocha-bfa20d403186))
+
+Meeting #7 - Date: 03/03/2020 - Time: 6:30 to 8:00
+- Proposed Agenda Items: 
+    - Is there explanation of anything today?
+    - Reorganization of repo files...
+    - Assigned duties (no meeting next week; Spring Break)
+    - Sprint 2 Graded - Good job guys
+    - Sprint 3 Objectives - On Canvas
+- Actual Minutes:
+    - 
