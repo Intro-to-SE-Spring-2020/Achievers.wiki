@@ -63,4 +63,6 @@ Meeting #7 - Date: 03/03/2020 - Time: 6:30 to 8:00
     - Sprint 2 Graded - Good job guys
     - Sprint 3 Objectives - On Canvas
 - Actual Minutes:
-    - 
+    - Listed what needs to be done for Spr 3
+    - Assigments given out
+      
