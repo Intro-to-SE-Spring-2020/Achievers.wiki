@@ -66,3 +66,12 @@ Meeting #7 - Date: 03/03/2020 - Time: 6:30 to 8:00
     - Listed what needs to be done for Spr 3
     - Assigments given out
       
+Meeting #8 - Date: 03/24/2020 - Time: 6:30 to 8:00
+First Meeting After Outbreak and Extended Spring Break
+- Proposed Agenda Items: 
+    - Review assignments from last time... (Dalton with testing)
+    - Discuss potential Presentation Topic (the sleep one?)
+    - Work on PowerPoint
+    - Work on stuff that will be due next week (Core Features & test document)
+- Actual Minutes:
+    - 
