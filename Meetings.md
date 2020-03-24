@@ -74,4 +74,4 @@ First Meeting After Outbreak and Extended Spring Break
     - Work on PowerPoint
     - Work on stuff that will be due next week (Core Features & test document)
 - Actual Minutes:
-    - 
+    - Placeholder so the above line doesn't look like a header
