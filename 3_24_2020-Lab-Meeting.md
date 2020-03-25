@@ -1,4 +1,4 @@
-# 3/24/2020 Lab Meeting
+
 
 Need to submit two things. 
 Assingments --> Sprint 3 --> Submit Assignment
