@@ -9,4 +9,4 @@ Here is all of the design documentation for our project!
   - [Comment](https://raw.githubusercontent.com/Intro-to-SE-Spring-2020/Achievers/883eccc84ae6b7a4c31331755452494f1428cbf2/Submit%20Comment.png)
   - [Edit Profile](https://github.com/Intro-to-SE-Spring-2020/Achievers/blob/883eccc84ae6b7a4c31331755452494f1428cbf2/Edit%20Profile.png)
   - [Create Tweet](https://raw.githubusercontent.com/Intro-to-SE-Spring-2020/Achievers/883eccc84ae6b7a4c31331755452494f1428cbf2/Post.png)
-- [Class Diagrams](https://github.com/Intro-to-SE-Spring-2020/Achievers/blob/eb2f64b3f8c8b74672ca8cb4e1cf23c1d8e0c2d4/class_digrams.png)
+- [Class Diagrams](https://github.com/Intro-to-SE-Spring-2020/Achievers/blob/FelicityHarvard-patch-1/class_digrams.png)
