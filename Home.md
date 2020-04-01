@@ -4,3 +4,4 @@ This wiki will allow you to run through the collaboration and use of our brand n
 
 * [Meetings](https://github.com/Intro-to-SE-Spring-2020/Achievers/wiki/Meetings)
 * [Design Page](https://github.com/Intro-to-SE-Spring-2020/Achievers/wiki/Design-Page) 
+* [Testing](https://github.com/Intro-to-SE-Spring-2020/Achievers/wiki/Testing)
